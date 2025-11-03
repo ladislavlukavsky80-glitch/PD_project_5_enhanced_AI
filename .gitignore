@@ -1,0 +1,15 @@
+run.txt
+run1.txt
+
+.env
+
+# Python build files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# IDE configs
+.idea/

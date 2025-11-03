@@ -1,0 +1,5 @@
+﻿page,cells_total,cells_match,accuracy
+IPDdiaries_scan_p01_pp,400,341,0.8525
+IPDdiaries_scan_p02_pp,400,360,0.9
+IPDdiaries_scan_p03_pp,400,375,0.9375
+IPDdiaries_scan_p06_pp,400,366,0.915

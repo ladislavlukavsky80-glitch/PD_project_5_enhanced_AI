@@ -1,0 +1,4061 @@
+{
+  "template_image": "preprocessed_pages\\IPDdiaries_scan_p01_pp.png",
+  "info": {
+    "grids": 5,
+    "grid_rows": 20,
+    "grid_cols": 4,
+    "dates": 5
+  },
+  "rois": [
+    {
+      "name": "grid1_r01_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        55,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r01_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        55,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r01_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        55,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r01_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        55,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r02_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        172,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r02_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        172,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r02_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        172,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r02_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        172,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r03_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        289,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r03_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        289,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r03_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        289,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r03_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        289,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r04_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        406,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r04_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        406,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r04_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        406,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r04_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        406,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r05_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        523,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r05_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        523,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r05_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        523,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r05_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        523,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r06_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        640,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r06_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        640,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r06_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        640,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r06_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        640,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r07_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        757,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r07_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        757,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r07_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        757,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r07_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        757,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r08_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        874,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r08_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        874,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r08_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        874,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r08_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        874,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r09_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        991,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r09_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        991,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r09_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        991,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r09_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        991,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r10_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1108,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid1_r10_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1108,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid1_r10_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1108,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid1_r10_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1108,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid1_r11_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1226,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r11_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1226,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r11_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1226,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r11_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1226,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r12_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1343,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r12_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1343,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r12_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1343,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r12_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1343,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r13_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1460,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r13_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1460,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r13_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1460,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r13_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1460,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r14_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1577,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r14_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1577,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r14_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1577,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r14_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1577,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r15_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1694,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r15_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1694,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r15_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1694,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r15_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1694,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r16_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1811,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r16_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1811,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r16_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1811,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r16_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1811,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r17_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        1928,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r17_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        1928,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r17_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        1928,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r17_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        1928,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r18_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        2045,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r18_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        2045,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r18_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        2045,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r18_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        2045,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r19_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        2162,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r19_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        2162,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r19_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        2162,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r19_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        2162,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r20_c01",
+      "type": "checkbox",
+      "bbox": [
+        196,
+        2279,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r20_c02",
+      "type": "checkbox",
+      "bbox": [
+        282,
+        2279,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r20_c03",
+      "type": "checkbox",
+      "bbox": [
+        369,
+        2279,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid1_r20_c04",
+      "type": "checkbox",
+      "bbox": [
+        456,
+        2279,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r01_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        50,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r01_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        50,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r01_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        50,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r01_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        50,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r02_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        168,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r02_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        168,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r02_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        168,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r02_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        168,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r03_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        286,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r03_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        286,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r03_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        286,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r03_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        286,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r04_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        403,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r04_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        403,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r04_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        403,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r04_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        403,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r05_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        521,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r05_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        521,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r05_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        521,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r05_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        521,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r06_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        639,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r06_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        639,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r06_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        639,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r06_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        639,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r07_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        757,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r07_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        757,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r07_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        757,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r07_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        757,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r08_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        875,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r08_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        875,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r08_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        875,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r08_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        875,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r09_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        992,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r09_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        992,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r09_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        992,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r09_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        992,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r10_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1110,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r10_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1110,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r10_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1110,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r10_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1110,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r11_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1228,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r11_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1228,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r11_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1228,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r11_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1228,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r12_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1346,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r12_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1346,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r12_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1346,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r12_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1346,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r13_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1464,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r13_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1464,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r13_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1464,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r13_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1464,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r14_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1581,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r14_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1581,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r14_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1581,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r14_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1581,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r15_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1699,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r15_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1699,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r15_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1699,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r15_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1699,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r16_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1817,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r16_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1817,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r16_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1817,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r16_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1817,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r17_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        1935,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r17_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        1935,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r17_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        1935,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r17_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        1935,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r18_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        2053,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r18_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        2053,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r18_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        2053,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r18_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        2053,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid2_r19_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        2170,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r19_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        2170,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r19_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        2170,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r19_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        2170,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r20_c01",
+      "type": "checkbox",
+      "bbox": [
+        657,
+        2288,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r20_c02",
+      "type": "checkbox",
+      "bbox": [
+        744,
+        2288,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r20_c03",
+      "type": "checkbox",
+      "bbox": [
+        830,
+        2288,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid2_r20_c04",
+      "type": "checkbox",
+      "bbox": [
+        916,
+        2288,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r01_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        50,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r01_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        50,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r01_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        50,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r01_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        50,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r02_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        168,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r02_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        168,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r02_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        168,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r02_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        168,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r03_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        286,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r03_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        286,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r03_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        286,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r03_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        286,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r04_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        403,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r04_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        403,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r04_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        403,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r04_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        403,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r05_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        521,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r05_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        521,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r05_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        521,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r05_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        521,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r06_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        639,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r06_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        639,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r06_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        639,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r06_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        639,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r07_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        757,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r07_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        757,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r07_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        757,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r07_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        757,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r08_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        875,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r08_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        875,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r08_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        875,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r08_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        875,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r09_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        992,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r09_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        992,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r09_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        992,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r09_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        992,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r10_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1110,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r10_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1110,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r10_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1110,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r10_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1110,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r11_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1228,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r11_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1228,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r11_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1228,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r11_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1228,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r12_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1346,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r12_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1346,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r12_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1346,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r12_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1346,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r13_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1464,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r13_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1464,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r13_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1464,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r13_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1464,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r14_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1581,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r14_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1581,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r14_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1581,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r14_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1581,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r15_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1699,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r15_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1699,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r15_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1699,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r15_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1699,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r16_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1817,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r16_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1817,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r16_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1817,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r16_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1817,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r17_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        1935,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r17_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        1935,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r17_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        1935,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r17_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        1935,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r18_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        2053,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r18_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        2053,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r18_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        2053,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r18_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        2053,
+        87,
+        117
+      ]
+    },
+    {
+      "name": "grid3_r19_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        2170,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r19_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        2170,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r19_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        2170,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r19_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        2170,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r20_c01",
+      "type": "checkbox",
+      "bbox": [
+        1123,
+        2288,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r20_c02",
+      "type": "checkbox",
+      "bbox": [
+        1210,
+        2288,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r20_c03",
+      "type": "checkbox",
+      "bbox": [
+        1296,
+        2288,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid3_r20_c04",
+      "type": "checkbox",
+      "bbox": [
+        1382,
+        2288,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r01_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        40,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r01_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        40,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r01_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        40,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r01_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        40,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r02_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        158,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r02_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        158,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r02_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        158,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r02_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        158,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r03_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        276,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r03_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        276,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r03_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        276,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r03_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        276,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r04_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        394,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r04_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        394,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r04_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        394,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r04_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        394,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r05_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        512,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r05_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        512,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r05_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        512,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r05_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        512,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r06_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        630,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r06_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        630,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r06_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        630,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r06_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        630,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r07_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        748,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r07_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        748,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r07_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        748,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r07_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        748,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r08_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        866,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r08_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        866,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r08_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        866,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r08_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        866,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r09_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        984,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r09_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        984,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r09_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        984,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r09_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        984,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r10_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1102,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r10_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1102,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r10_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1102,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r10_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1102,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r11_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1220,
+        87,
+        119
+      ]
+    },
+    {
+      "name": "grid4_r11_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1220,
+        86,
+        119
+      ]
+    },
+    {
+      "name": "grid4_r11_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1220,
+        86,
+        119
+      ]
+    },
+    {
+      "name": "grid4_r11_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1220,
+        87,
+        119
+      ]
+    },
+    {
+      "name": "grid4_r12_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1339,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r12_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1339,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r12_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1339,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r12_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1339,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r13_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1457,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r13_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1457,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r13_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1457,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r13_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1457,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r14_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1575,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r14_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1575,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r14_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1575,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r14_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1575,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r15_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1693,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r15_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1693,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r15_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1693,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r15_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1693,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r16_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1811,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r16_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1811,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r16_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1811,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r16_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1811,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r17_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        1929,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r17_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        1929,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r17_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        1929,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r17_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        1929,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r18_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        2047,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r18_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        2047,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r18_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        2047,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r18_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        2047,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r19_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        2165,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r19_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        2165,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r19_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        2165,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r19_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        2165,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r20_c01",
+      "type": "checkbox",
+      "bbox": [
+        1579,
+        2283,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r20_c02",
+      "type": "checkbox",
+      "bbox": [
+        1666,
+        2283,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r20_c03",
+      "type": "checkbox",
+      "bbox": [
+        1752,
+        2283,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid4_r20_c04",
+      "type": "checkbox",
+      "bbox": [
+        1838,
+        2283,
+        87,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r01_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        40,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r01_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        40,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r01_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        40,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r01_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        40,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r02_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        158,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r02_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        158,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r02_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        158,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r02_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        158,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r03_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        276,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r03_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        276,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r03_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        276,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r03_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        276,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r04_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        393,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r04_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        393,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r04_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        393,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r04_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        393,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r05_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        511,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r05_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        511,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r05_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        511,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r05_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        511,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r06_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        629,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r06_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        629,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r06_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        629,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r06_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        629,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r07_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        747,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r07_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        747,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r07_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        747,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r07_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        747,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r08_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        865,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r08_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        865,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r08_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        865,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r08_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        865,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r09_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        982,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r09_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        982,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r09_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        982,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r09_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        982,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r10_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1100,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r10_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1100,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r10_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1100,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r10_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1100,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r11_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1218,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r11_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1218,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r11_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1218,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r11_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1218,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r12_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1336,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r12_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1336,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r12_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1336,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r12_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1336,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r13_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1454,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r13_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1454,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r13_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1454,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r13_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1454,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r14_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1571,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r14_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1571,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r14_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1571,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r14_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1571,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r15_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1689,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r15_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1689,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r15_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1689,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r15_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1689,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r16_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1807,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r16_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1807,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r16_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1807,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r16_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1807,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r17_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        1925,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r17_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        1925,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r17_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        1925,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r17_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        1925,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r18_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        2043,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r18_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        2043,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r18_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        2043,
+        86,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r18_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        2043,
+        85,
+        117
+      ]
+    },
+    {
+      "name": "grid5_r19_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        2160,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r19_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        2160,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r19_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        2160,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r19_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        2160,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r20_c01",
+      "type": "checkbox",
+      "bbox": [
+        2040,
+        2278,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r20_c02",
+      "type": "checkbox",
+      "bbox": [
+        2125,
+        2278,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r20_c03",
+      "type": "checkbox",
+      "bbox": [
+        2210,
+        2278,
+        86,
+        118
+      ]
+    },
+    {
+      "name": "grid5_r20_c04",
+      "type": "checkbox",
+      "bbox": [
+        2296,
+        2278,
+        85,
+        118
+      ]
+    },
+    {
+      "name": "date1",
+      "type": "date",
+      "bbox": [
+        140,
+        2892,
+        80,
+        306
+      ]
+    },
+    {
+      "name": "date2",
+      "type": "date",
+      "bbox": [
+        597,
+        2897,
+        95,
+        306
+      ]
+    },
+    {
+      "name": "date3",
+      "type": "date",
+      "bbox": [
+        1058,
+        2882,
+        90,
+        301
+      ]
+    },
+    {
+      "name": "date4",
+      "type": "date",
+      "bbox": [
+        1524,
+        2892,
+        75,
+        306
+      ]
+    },
+    {
+      "name": "date5",
+      "type": "date",
+      "bbox": [
+        1990,
+        2882,
+        65,
+        296
+      ]
+    }
+  ]
+}
